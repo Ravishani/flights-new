@@ -1392,7 +1392,7 @@ function LocationField({
     };
 
     return (
-        <div className="relative z-10 w-full min-w-0">
+        <div className="relative w-full min-w-0">
             <div className={`${fieldClass} ${isOpen ? activeClass : inactiveClass}`}>
                 <span className={`flex h-7 w-7 shrink-0 items-center justify-center rounded-[6px] ${
                     isOpen
