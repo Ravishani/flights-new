@@ -2012,7 +2012,7 @@ function TravellerField({
   updateTraveller,
 }) {
   return (
-    <div className="relative z-20 w-full min-w-0">
+    <div className="relative w-full min-w-0">
       <button
         type="button"
         onClick={() => {
